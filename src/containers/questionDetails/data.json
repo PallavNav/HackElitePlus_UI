@@ -1,0 +1,28 @@
+
+{
+      "title": "How to start with React",
+      "postedOn": "1 year, 11 months ago",
+      "status": "active",
+      "views": 6000,
+      "description": "Can anyone please tell me how redirect works in react?Im from Angular background and trying to learn React.I have a small application, where I want to redirect the user to profile component on click of a button.This is a very basic requirement but theres no proper documentation available (or Im not able to find one).Any help will be appreciated.Heres my code",
+      "tags": ["javascrpt", "dom"],
+      "postedBy": ["javascrpt", "dom"],
+      "attachedAnswer": "Initial answer",
+      "totalAnswer": 8,
+      "id":1001,
+      "answer": [{
+        "id": 101,
+        "title": "How to start with React",
+        "answeredOn": "1 year, 11 months ago",
+        "status": "active",
+        "upvote": 60,
+        "downVote": 6,
+        "description": "Can anyone please tell me how redirect works in react?Im from Angular background and trying to learn React.I have a small application, where I want to redirect the user to profile component on click of a button.This is a very basic requirement but theres no proper documentation available (or Im not able to find one).Any help will be appreciated.Heres my code",
+        "tags": ["javascrpt", "dom"],
+        "answeredBy": ["javascrpt", "dom"],
+        "attachedAnswer": "Initial answer",
+        "totalAnswer": 8,
+        "imageURL":""
+      }]
+    }
+  

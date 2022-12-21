@@ -1,0 +1,24 @@
+.css-1aquho2-MuiTabs-indicator{
+    height: 5px !important;
+}
+.in-text{
+    opacity: 0.6;
+}
+.vote-icon:hover{
+    cursor: pointer;
+}
+
+.postedOn {
+    text-align: right;
+    font-family: "Roboto","Helvetica","Arial",sans-serif;
+    padding: 12px;
+}
+
+.question_tags {
+    padding-left: 8%;
+    padding-top: 2%;
+}
+
+.vote-icon_search {
+    color: lightgray;
+}

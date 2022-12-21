@@ -1,0 +1,30 @@
+.text-link {
+    color: inherit;
+    text-decoration: inherit;
+    display: inline-flex;
+}
+
+.logo_img {
+    width: 100%;
+    border-radius: 6%;
+}
+.logo-box{
+    width: 40%;
+    padding: 10px 10px 0px 15px;
+}
+.site-name{
+    width: 63%;
+    padding: 16px 5px 0px 0px;
+}
+
+.right-menu .css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root{
+    color: #fff !important;
+}
+.right-menu .MuiSvgIcon-root{
+    color: #fff !important;
+}
+.right-menu .MuiOutlinedInput-root, .right-menu .MuiInputBase-root{
+    border-color: #fff !important;
+    max-width: 160px;
+    min-width: 160px;
+}

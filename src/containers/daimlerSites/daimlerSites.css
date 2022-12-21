@@ -1,0 +1,31 @@
+.centre {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    padding-top: 4%;
+}
+
+.text_centre {
+    text-align: center;
+}
+
+.pdf_2 {
+    padding-left: 2%;
+}
+
+.pdt_2 {
+    padding-top: 2%;
+}
+
+.padding_left_38 {
+    padding-left: 38%;
+}
+
+.icon_color {
+    color:gray;
+}
+
+.link{
+    text-decoration: none;
+}

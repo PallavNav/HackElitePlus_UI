@@ -1,0 +1,38 @@
+.hidden {
+    display: none;
+  }
+
+.divMargin {
+    margin-top: 2%;
+    margin-bottom: 2%;
+    margin-left: 1%;
+}
+
+.error_outline {
+  outline: 1px solid red;
+}
+
+.txtfield_width {
+  width: 97% !important;
+}
+
+.multiSelectContainer {
+  width: 97% !important;
+  margin: 16px;
+}
+
+.searchWrapper {
+  min-height: 65px !important;
+}
+
+.multiSelectContainer input {
+  width: 100%;
+}
+
+#rteditor {
+  width: 97% !important;
+  margin: 16px;
+  padding-bottom: 2%;
+}
+
+

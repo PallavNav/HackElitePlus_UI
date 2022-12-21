@@ -1,0 +1,37 @@
+.css-1aquho2-MuiTabs-indicator{
+    height: 5px !important;
+}
+.in-text{
+    opacity: 0.6;
+}
+.pd_2 {
+    padding-bottom: 2% !important
+}
+.error_outline {
+    outline: 1px solid red !important;
+}
+.mgt_2 {
+    margin-top: 2% !important
+}
+
+.pd_l5 {
+    padding-left: 5%;
+}
+
+.pd_l2 {
+    padding-left: 5px;
+    color: #000;
+}
+
+.check_mark {
+    margin-top: 1px !important;
+    margin-left: 5px !important;
+}
+
+.invalidate_answer {
+    color: red;
+}
+
+.invalid_answer_content {
+    background: lightgray !important;
+}
